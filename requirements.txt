@@ -1,0 +1,29 @@
+# Core required dependencies (Python >= 3.10; tkinter is part of Python stdlib,
+
+# though Linux users may need the system package python3-tk)
+
+numpy
+
+pandas
+
+matplotlib
+
+scipy
+
+statsmodels
+
+customtkinter
+
+openpyxl
+
+ 
+
+# Optional dependencies (install to enable PubChem lookup, RDKit validation/2D
+
+# depiction, and legacy .xls import via pandas)
+
+# pubchempy
+
+# rdkit
+
+# xlrd

@@ -1,0 +1,57 @@
+# Python bytecode and caches
+
+__pycache__/
+
+*.py[cod]
+
+*$py.class
+
+ 
+
+# Virtual environments
+
+.venv/
+
+venv/
+
+env/
+
+ 
+
+# IDE and editor configuration
+
+.vscode/
+
+.idea/
+
+*.swp
+
+ 
+
+# OS generated files
+
+.DS_Store
+
+Thumbs.db
+
+desktop.ini
+
+ 
+
+# Local runtime database and ad-hoc exports created in repository root
+
+/data.csv
+
+/*_results.csv
+
+/*_results.xlsx
+
+/*_results_plots.png
+
+/*_results_plots.pdf
+
+ 
+
+# Keep curated example outputs inside examples/
+
+!examples/**

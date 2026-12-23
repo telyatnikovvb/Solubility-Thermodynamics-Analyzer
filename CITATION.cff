@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+
+title: "Solubility Thermodynamics Analyzer: A Desktop Python Application for Solubility Data Processing and Regression Diagnostics"
+
+message: "If you use this software, please cite it using the metadata below."
+
+type: software
+
+authors:
+
+  - given-names: "Victor B."
+
+    family-names: "Telyatnikov"
+
+    orcid: "https://orcid.org/0009-0005-3877-7784"
+
+    affiliation: "Infochemistry Scientific Center, ITMO University, 9 Lomonosova St., 191002 Saint Petersburg, Russia"
+
+  - given-names: "Alexander S."
+
+    family-names: "Novikov"
+
+    email: "novikov@itmo.ru"
+
+    orcid: "https://orcid.org/0000-0001-9913-5324"
+
+    affiliation: "Infochemistry Scientific Center, ITMO University, Saint Petersburg, Russia; Institute of Natural Sciences, Immanuel Kant Baltic Federal University, 14 Alexandra Nevskogo St., 236041 Kaliningrad, Russia"
+
+version: "1.0.0"
+
+date-released: "2026-12-21"
+
+license: "MIT"
+
+repository-code: "https://github.com/telyatnikovvb/Solubility-Thermodynamics-Analyzer"
+
+keywords:
+
+  - "cheminformatics"
+
+  - "solubility in non-aqueous solvents"
+
+  - "regression diagnostics"
+
+  - "van 't Hoff thermodynamics"
+
+  - "gravimetric solubility"
+
+  - "Python"
